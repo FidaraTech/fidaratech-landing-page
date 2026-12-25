@@ -6,9 +6,10 @@
     <title>FidaraTech | Technology for everyday life</title>
     <meta
       name="description"
-      content="FidaraTech builds simple, reliable digital products that turn complex problems into effortless experiences."
+      content="FidaraTech builds simple, reliable digital products that turn complex problems into effortless experiences. Meet Lumina, our AI agents for research groups."
     />
-    <link rel="icon" type="image/png" href="logo/favicon-circle.png" />
+    <meta name="theme-color" content="#020d1d" />
+    <link rel="icon" type="image/png" href="logo/favicon-128.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,66 +17,74 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <noscript>
+      <style>
+        [data-aos] { opacity: 1 !important; transform: none !important; }
+      </style>
+    </noscript>
   </head>
-  <body>
+  <body id="top">
+    <a href="#main" class="skip-link">Skip to content</a>
+
     <div class="disclaimer" role="note">
-      <div class="container disclaimer__inner">
-        <span class="disclaimer__dot" aria-hidden="true"></span>
-        <p>
-          This website does not belong to a real company. It is a
-          <strong>Planspiel Web Engineering</strong> project at University of
-          Technology Chemnitz.
-        </p>
-      </div>
+      <p class="container">
+        This website does not belong to a real company. It is a Planspiel Web
+        Engineering project at University of Technology Chemnitz.
+      </p>
     </div>
+
     <header class="nav" id="nav">
       <div class="container nav__inner">
         <a href="#top" class="nav__brand" aria-label="FidaraTech home">
           <img
-            src="logo/Group-2-FidaraTech-logo.png"
+            src="logo/fidaratech-wordmark.webp"
             alt="FidaraTech"
+            width="780"
+            height="144"
             class="nav__logo"
           />
         </a>
-        <nav class="nav__links" id="navLinks">
+        <nav class="nav__links" id="navLinks" aria-label="Main">
           <a href="#vision">Vision</a>
           <a href="#mission">Mission</a>
           <a href="#values">Values</a>
+          <a href="#lumina">Lumina</a>
           <a href="#team">Team</a>
-          <a href="#contact" class="btn btn--ghost btn--sm">Contact</a>
+          <a href="#contact" class="nav__cta">Contact</a>
         </nav>
         <button
           class="nav__toggle"
           id="navToggle"
-          aria-label="Toggle menu"
+          type="button"
+          aria-label="Menu"
+          aria-controls="navLinks"
           aria-expanded="false"
         >
-          <span></span><span></span><span></span>
+          <span></span><span></span>
         </button>
       </div>
     </header>
 
-    <main id="top">
+    <main id="main">
       <!-- HERO -->
       <section class="hero">
-        <div class="hero__bg" aria-hidden="true"></div>
-        <div class="container hero__inner">
-          <span class="hero__eyebrow" data-aos="fade-up"
-            >A university project · WS 2026/27</span
-          >
-          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="80">
-            Technology that makes
-            <span class="grad">everyday life</span> better.
+        <div class="container">
+          <a href="#lumina" class="hero__chip" data-aos="fade-up">
+            <span class="hero__chip-dot" aria-hidden="true"></span>
+            <span>Now introducing <strong>Lumina</strong></span>
+            <span class="hero__chip-arrow" aria-hidden="true">→</span>
+          </a>
+          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="50">
+            Technology that makes <em>everyday&nbsp;life</em> better.
           </h1>
-          <p class="hero__lead" data-aos="fade-up" data-aos-delay="160">
+          <p class="hero__lead" data-aos="fade-up" data-aos-delay="100">
             FidaraTech builds simple, reliable digital products that turn
             complex problems into effortless experiences, and keep evolving
             with technology.
           </p>
-          <div class="hero__cta" data-aos="fade-up" data-aos-delay="240">
+          <div class="hero__cta" data-aos="fade-up" data-aos-delay="150">
             <a href="#vision" class="btn btn--primary">Discover our story</a>
             <a href="#team" class="btn btn--ghost">Meet the co-founders</a>
           </div>
@@ -84,208 +93,219 @@
 
       <!-- VISION -->
       <section id="vision" class="section">
-        <div class="container two-col">
-          <div data-aos="fade-right">
-            <span class="section__label">01 · Vision</span>
-            <h2 class="section__title">Where we're headed.</h2>
-          </div>
-          <div class="section__body" data-aos="fade-left">
-            <p class="lead">
-              To make everyday life better by building technology that solves
-              real problems and is accessible to everyone.
-            </p>
-          </div>
+        <div class="container statement" data-aos="fade-up">
+          <p class="label">Vision</p>
+          <h2 class="title">Where we're headed.</h2>
+          <p class="statement__text">
+            To make everyday life better by building technology that solves
+            real problems and is accessible to everyone.
+          </p>
         </div>
       </section>
 
       <!-- MISSION -->
-      <section id="mission" class="section section--alt">
-        <div class="container two-col">
-          <div data-aos="fade-right">
-            <span class="section__label">02 · Mission</span>
-            <h2 class="section__title">What we're here to do.</h2>
-          </div>
-          <div class="section__body" data-aos="fade-left">
-            <p class="lead">
-              To build simple, reliable digital products that turn complex
-              problems into effortless experiences, and keep evolving with
-              technology.
-            </p>
-          </div>
+      <section id="mission" class="section section--ruled">
+        <div class="container statement" data-aos="fade-up">
+          <p class="label">Mission</p>
+          <h2 class="title">What we're here to do.</h2>
+          <p class="statement__text">
+            To build simple, reliable digital products that turn complex
+            problems into effortless experiences, and keep evolving with
+            technology.
+          </p>
         </div>
       </section>
 
       <!-- VALUES -->
-      <section id="values" class="section">
+      <section id="values" class="section section--ruled">
+        <div class="container values" data-aos="fade-up">
+          <div>
+            <p class="label">Values</p>
+            <h2 class="title">The principles we build&nbsp;on.</h2>
+          </div>
+          <dl class="values__list">
+            <div class="value">
+              <dt>Reliability</dt>
+              <dd>Products people can count on, every day: stable, secure, and well-crafted.</dd>
+            </div>
+            <div class="value">
+              <dt>Accessibility</dt>
+              <dd>Designed to work for everyone, regardless of ability, device, or context.</dd>
+            </div>
+            <div class="value">
+              <dt>Integrity</dt>
+              <dd>Honest decisions, transparent choices, and respect for the people we serve.</dd>
+            </div>
+            <div class="value">
+              <dt>Collaboration</dt>
+              <dd>Diverse perspectives, shared ownership, and better outcomes together.</dd>
+            </div>
+            <div class="value">
+              <dt>Lasting Impact</dt>
+              <dd>We measure success by the difference we make, not the features we ship.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- LUMINA (PRODUCT) -->
+      <section id="lumina" class="section lumina">
         <div class="container">
-          <div class="section__head" data-aos="fade-up">
-            <span class="section__label">03 · Values</span>
-            <h2 class="section__title">The principles we build on.</h2>
+          <div class="lumina__intro" data-aos="fade-up">
+            <p class="label">Our product</p>
+            <h2>
+              <img
+                src="logo/lumina-logo-transparent.webp"
+                alt="Lumina. Research, illuminated."
+                width="1504"
+                height="400"
+                class="lumina__logo"
+              />
+            </h2>
+            <p class="lumina__lead">
+              Lumina is a team of six AI agents built for university research
+              groups. It prepares meetings, tracks projects and follows up on
+              tasks, showing the evidence behind every suggestion, and never
+              acting without human approval.
+            </p>
           </div>
-          <div class="values">
-            <article class="value" data-aos="fade-up">
-              <div class="value__num">01</div>
-              <h3>Reliability</h3>
-              <p>
-                Products people can count on, every day: stable, secure, and
-                well-crafted.
-              </p>
-            </article>
-            <article class="value" data-aos="fade-up" data-aos-delay="80">
-              <div class="value__num">02</div>
-              <h3>Accessibility</h3>
-              <p>
-                Designed to work for everyone, regardless of ability, device, or
-                context.
-              </p>
-            </article>
-            <article class="value" data-aos="fade-up" data-aos-delay="160">
-              <div class="value__num">03</div>
-              <h3>Integrity</h3>
-              <p>
-                Honest decisions, transparent choices, and respect for the
-                people we serve.
-              </p>
-            </article>
-            <article class="value" data-aos="fade-up" data-aos-delay="240">
-              <div class="value__num">04</div>
-              <h3>Collaboration</h3>
-              <p>
-                Diverse perspectives, shared ownership, and better outcomes
-                together.
-              </p>
-            </article>
-            <article class="value" data-aos="fade-up" data-aos-delay="320">
-              <div class="value__num">05</div>
-              <h3>Lasting Impact</h3>
-              <p>
-                We measure success by the difference we make, not the features
-                we ship.
-              </p>
-            </article>
-          </div>
+
+          <h3 class="lumina__subtitle" data-aos="fade-up">
+            Six agents, one research workflow.
+          </h3>
+          <ul class="agents" data-aos="fade-up">
+            <li class="agent">
+              <h4>Research Agent</h4>
+              <p>Scans new papers and conferences, summarises each one and links it to the project or thesis it supports.</p>
+            </li>
+            <li class="agent">
+              <h4>Project Agent</h4>
+              <p>Brings project information together and flags overdue work, missing owners and open action items before every meeting.</p>
+            </li>
+            <li class="agent">
+              <h4>Student Agent</h4>
+              <p>Tracks supervision activity and surfaces thesis students who haven't had a meeting for an extended period.</p>
+            </li>
+            <li class="agent">
+              <h4>Communication Agent</h4>
+              <p>Drafts emails, progress updates and announcements from real context. Nothing is sent without your approval.</p>
+            </li>
+            <li class="agent">
+              <h4>Meeting Agent</h4>
+              <p>Prepares draft agendas, organises notes and records decisions. Every topic links back to its original source.</p>
+            </li>
+            <li class="agent agent--coordinator">
+              <h4>Coordinator Agent</h4>
+              <p>Plans the workflow, delegates to the specialists and brings their results together. The light that connects it all.</p>
+            </li>
+          </ul>
+
+          <p class="lumina__note">
+            Launching with a free pilot at the VSR professorship, TU Chemnitz.
+          </p>
         </div>
       </section>
 
       <!-- TEAM -->
-      <section id="team" class="section section--alt">
+      <section id="team" class="section">
         <div class="container">
-          <div class="section__head" data-aos="fade-up">
-            <span class="section__label">04 · Co-Founders</span>
-            <h2 class="section__title">The minds behind FidaraTech.</h2>
-            <p class="section__sub">
+          <div class="team__head" data-aos="fade-up">
+            <p class="label">Co-Founders</p>
+            <h2 class="title">The minds behind FidaraTech.</h2>
+            <p class="team__sub">
               Seven co-founders with a shared belief: good technology should
               feel effortless.
             </p>
           </div>
-
-          <div class="team">
-            <figure class="member" data-aos="fade-up">
-              <div class="member__photo">
-                <img
-                  src="team/yogesh.png"
-                  alt="Yogesh Karnan"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Yogesh Karnan</h3>
-                <p>Backend &amp; DevOps Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="60">
-              <div class="member__photo">
-                <img
-                  src="team/rohit.jpeg"
-                  alt="Rohit Gurung"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Rohit Gurung</h3>
-                <p>AI Platform Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="120">
-              <div class="member__photo">
-                <img
-                  src="team/shanmugam.jpeg"
-                  alt="Shanmugam Palaniappan"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Shanmugam Palaniappan</h3>
-                <p>Frontend Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="180">
-              <div class="member__photo">
-                <img
-                  src="team/raghul.PNG"
-                  alt="Raghul Govindan"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Raghul Govindan</h3>
-                <p>Full-Stack Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="240">
-              <div class="member__photo">
-                <img
-                  src="team/karishma.png"
-                  alt="Karishma Ramesh"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Karishma Ramesh</h3>
-                <p>Integrations Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="300">
-              <div class="member__photo">
-                <img
-                  src="team/keval.png"
-                  alt="Keval Rabadiya"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Keval Rabadiya</h3>
-                <p>Full-Stack Engineer</p>
-              </figcaption>
-            </figure>
-
-            <figure class="member" data-aos="fade-up" data-aos-delay="360">
-              <div class="member__photo">
-                <img
-                  src="team/sonia.png"
-                  alt="Soniya Dangol"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>
-                <h3>Soniya Dangol</h3>
-                <p>Frontend Engineer</p>
-              </figcaption>
-            </figure>
-          </div>
+          <ul class="team" data-aos="fade-up">
+            <li class="member">
+              <img
+                src="team/web/yogesh.webp"
+                alt="Portrait of Yogesh Karnan"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Yogesh Karnan</h3>
+              <p>Backend &amp; DevOps Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/rohit.webp"
+                alt="Portrait of Rohit Gurung"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Rohit Gurung</h3>
+              <p>AI Platform Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/shanmugam.webp"
+                alt="Portrait of Shanmugam Palaniappan"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Shanmugam Palaniappan</h3>
+              <p>Frontend Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/raghul.webp"
+                alt="Portrait of Raghul Govindan"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Raghul Govindan</h3>
+              <p>Full-Stack Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/karishma.webp"
+                alt="Portrait of Karishma Ramesh"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Karishma Ramesh</h3>
+              <p>Integrations Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/keval.webp"
+                alt="Portrait of Keval Rabadiya"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Keval Rabadiya</h3>
+              <p>Full-Stack Engineer</p>
+            </li>
+            <li class="member">
+              <img
+                src="team/web/sonia.webp"
+                alt="Portrait of Soniya Dangol"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+              <h3>Soniya Dangol</h3>
+              <p>Frontend Engineer</p>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <!-- CONTACT / CTA -->
-      <section id="contact" class="section cta">
-        <div class="container cta__inner" data-aos="fade-up">
-          <h2>Let's build something that lasts.</h2>
-          <p>Reach out. We'd love to hear from you.</p>
+      <!-- CONTACT -->
+      <section id="contact" class="section section--ruled">
+        <div class="container contact" data-aos="fade-up">
+          <div>
+            <h2 class="title">Let's build something that&nbsp;lasts.</h2>
+            <p>Reach out. We'd love to hear from you.</p>
+          </div>
           <a href="mailto:contact@fidaratech.de" class="btn btn--primary"
             >contact@fidaratech.de</a
           >
@@ -295,43 +315,46 @@
 
     <footer class="footer">
       <div class="container footer__inner">
-        <div class="footer__main">
-          <div class="footer__brand">
-            <img src="logo/fidaratech-short-logo.png" alt="FidaraTech" />
+        <div class="footer__brand">
+          <img
+            src="logo/fidaratech-mark.webp"
+            alt=""
+            width="187"
+            height="192"
+            class="footer__mark"
+          />
+          <div>
             <p>
               © 2026 FidaraTech. A university project at University of
               Technology Chemnitz.
             </p>
-          </div>
-
-          <nav class="footer__links">
-            <a
-              href="https://www.linkedin.com/company/fidaratech"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="footer__social"
-              aria-label="FidaraTech on LinkedIn"
-            >
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
+            <nav class="footer__links" aria-label="Footer">
+              <a
+                href="https://www.linkedin.com/company/fidaratech"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="FidaraTech on LinkedIn"
               >
-                <path
-                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"
-                />
-              </svg>
-              <!-- <span>LinkedIn</span> -->
-            </a>
-            <a href="imprint.html">Imprint</a>
-            <a href="privacy.html">Privacy</a>
-          </nav>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"
+                  />
+                </svg>
+              </a>
+              <a href="imprint.html">Imprint</a>
+              <a href="privacy.html">Privacy</a>
+            </nav>
+          </div>
         </div>
 
         <div class="footer__contact">
-          <h3>Contact Us</h3>
+          <h2>Contact Us</h2>
           <address>
             Straße der Nationen 62,<br />
             09111 Chemnitz, Germany

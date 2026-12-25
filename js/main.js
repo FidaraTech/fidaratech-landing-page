@@ -3,38 +3,43 @@
   const toggle = document.getElementById('navToggle');
   const links = document.getElementById('navLinks');
 
-  if (toggle && nav) {
-    toggle.addEventListener('click', () => {
-      const isOpen = nav.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-  }
+  const setOpen = (open) => {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  };
 
-  if (links && nav) {
-    links.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        if (nav.classList.contains('is-open')) {
-          nav.classList.remove('is-open');
-          toggle?.setAttribute('aria-expanded', 'false');
-        }
-      });
-    });
-  }
+  toggle.addEventListener('click', () => {
+    setOpen(!nav.classList.contains('is-open'));
+  });
+  links.addEventListener('click', (e) => {
+    if (e.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', (e) => {
+    if (!nav.contains(e.target)) setOpen(false);
+  });
 
   const onScroll = () => {
-    if (!nav) return;
-    nav.classList.toggle('is-scrolled', window.scrollY > 8);
+    nav.classList.toggle('is-scrolled', nav.getBoundingClientRect().top <= 0 && window.scrollY > 0);
   };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
   if (window.AOS) {
     window.AOS.init({
-      duration: 650,
+      duration: 600,
       easing: 'ease-out-cubic',
       once: true,
       offset: 60,
       disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
     });
+  } else {
+    // Animation library unavailable: never leave content hidden
+    document.querySelectorAll('[data-aos]').forEach((el) => el.removeAttribute('data-aos'));
   }
 })();
